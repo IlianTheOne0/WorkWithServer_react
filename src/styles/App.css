@@ -1,0 +1,14 @@
+.App
+{
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+h1
+{
+	margin-bottom: 16px;
+	
+	text-align: center;
+	
+	font-size: 24px;
+	font-weight: bold;
+}
