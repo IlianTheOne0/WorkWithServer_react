@@ -1,0 +1,65 @@
+.product-container
+{
+	max-width: 400px;
+
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+
+	margin: 0 auto 24px;
+	padding: 20px;
+
+	background-color: #ffffff;
+
+	font-family: Arial, Helvetica, sans-serif;
+
+	border: 1px solid #e0e0e0;
+	border-radius: 8px;
+
+	box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.product-container h2
+{
+	margin: 0 0 5px;
+
+	padding-bottom: 5px;
+	
+	color: #2c3e50;
+	
+	font-family: Arial, sans-serif;
+	
+	border-bottom: 1px solid #f0f0f0;
+}
+
+.product-price
+{
+	margin: 0;
+
+	font-size: 16px;
+	font-weight: bold;
+	
+	color: #34495e;
+}
+
+.validation-status
+{
+	margin-top: 10px;
+	padding: 10px;
+	border-radius: 5px;
+	font-weight: bold;
+}
+
+.valid
+{
+	background-color: #e6f7e6;
+	border: 1px solid #4CAF50;
+	color: #2e8b57;
+}
+
+.invalid
+{
+	background-color: #ffe6e6;
+	border: 1px solid #F44336;
+	color: #cc0000;
+}
