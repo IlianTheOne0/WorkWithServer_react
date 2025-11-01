@@ -1,0 +1,57 @@
+[
+	{
+		"name": "Correct User",
+		"user": {
+			"name": "John Doe",
+			"age": 30,
+			"email": "john@example.com"
+		}
+	},
+	{
+		"name": "Incorrect User - Missing Email",
+		"user": {
+			"name": "Emily Davis",
+			"age": 22
+		}
+	},
+	{
+		"name": "Incorrect User - Age Wrong Type",
+		"user": {
+			"name": "Sam Smith",
+			"age": "Twenty Five",
+			"email": "sam@example.com"
+		}
+	},
+	{
+		"name": "Incorrect User - Name Missing Field",
+		"user": {
+			"age": 40,
+			"email": "jane@example.com"
+		}
+	},
+	{
+		"name": "Incorrect User - All Fields Wrong Type",
+		"user": {
+			"name": 12345,
+			"age": "Thirty",
+			"email": false
+		}
+	},
+	{
+		"name": "Incorrect User - Extra Field",
+		"user": {
+			"name": "Michael Brown",
+			"age": 35,
+			"email": "michael@example.com",
+			"location": "New York"
+		}
+	},
+	{
+		"name": "Incorrect User - Empty Object",
+		"user": {}
+	},
+	{
+		"name": "Incorrect User - Other Type",
+		"user": "Not an object"
+	}
+]
