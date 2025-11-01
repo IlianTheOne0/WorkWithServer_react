@@ -1,5 +1,6 @@
 import Counter from "./components/Counter";
 import Auth from "./components/Auth";
+import ShoppingCart from "./components/Cart";
 
 function App()
 {
@@ -7,6 +8,7 @@ function App()
 		<div className="App">
 			<Counter/>
 			<Auth/>
+			<ShoppingCart/>
 		</div>
 	)
 }
