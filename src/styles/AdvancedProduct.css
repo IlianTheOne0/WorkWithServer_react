@@ -1,0 +1,90 @@
+.advanced-product-container
+{
+	max-width: 450px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+
+	margin: 0 auto 24px;
+	padding: 25px;
+
+	font-family: Arial, Helvetica, sans-serif;
+
+	border-radius: 10px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.advanced-product-container h2
+{
+	margin: 0 0 10px;
+	padding-bottom: 5px;
+
+	color: #333;
+	
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	font-size: 1.5em;
+	
+	border-bottom: 2px solid;
+}
+
+.advanced-product-container p
+{
+	margin: 0;
+
+	font-size: 1em;
+	
+	color: #555;
+}
+
+.validation-status
+{
+	margin-top: 15px;
+	padding: 10px;
+	border-radius: 5px;
+	font-weight: bold;
+	font-size: 0.9em;
+}
+
+.valid
+{
+	background-color: #f0fff4;
+	border: 1px solid #4CAF50;
+}
+.valid h2
+{
+	border-bottom-color: #4CAF50;
+}
+.valid .validation-status
+{
+	background-color: #d4edda;
+	color: #155724;
+}
+
+.invalid
+{
+	background-color: #fff0f0;
+	border: 1px solid #F44336;
+}
+.invalid h2
+{
+	border-bottom-color: #F44336;
+}
+.invalid .validation-status
+{
+	background-color: #f8d7da;
+	color: #721c24;
+}
+
+.error-list
+{
+	list-style-type: none;
+	padding-left: 0;
+	margin-top: 8px;
+	margin-bottom: 0;
+}
+.error-item
+{
+	font-weight: normal;
+	font-size: 0.95em;
+	padding: 2px 0;
+}
